@@ -14,8 +14,8 @@
 featured:
   - slug: nutri-flow
     name: NutriFlow
-    period: July 2025 - present
-    datetime: "2025-07-01"
+    period: June 2025 - present
+    datetime: "2025-06-01"
     accent: purple
     size: large
     meta_description: >-
@@ -149,8 +149,8 @@ featured:
 
   - slug: scandela
     name: Scandela
-    period: Sept 2023 - June 2025
-    datetime: "2025-06-01"
+    period: Sept 2022 - Feb 2025
+    datetime: "2025-02-01"
     accent: emerald
     size: small
     meta_description: >-

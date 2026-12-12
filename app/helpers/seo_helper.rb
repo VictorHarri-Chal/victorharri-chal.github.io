@@ -2,7 +2,7 @@ module SeoHelper
   SITE_NAME = "Victor Harri-Chal".freeze
   SITE_URL = "https://victorharri-chal.github.io".freeze
   DEFAULT_TITLE = "#{SITE_NAME} · Full-stack Ruby on Rails developer".freeze
-  DEFAULT_DESCRIPTION = "Full-stack Ruby on Rails developer working remote from Nantes. " \
+  DEFAULT_DESCRIPTION = "Full-stack Ruby on Rails developer based in Nantes. " \
                         "Production monoliths, a nutrition product of my own, and currently " \
                         "looking for my next role.".freeze
 
