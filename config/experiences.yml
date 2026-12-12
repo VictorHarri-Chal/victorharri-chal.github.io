@@ -6,26 +6,6 @@
 # link  : optional, points at the project page when one exists
 
 experience:
-  - company: Publidata
-    role: Full-stack developer
-    location: Remote
-    period: April 2026 - August 2026
-    badge: Permanent contract
-    description: >-
-      Publidata makes software for French local authorities. I worked on the dashboard their
-      partner cities use to run waste collection, shipping features and fixing bugs across a
-      Rails monolith. I also contributed to the Rails upgrade and to improving the product,
-      bringing a product and design perspective. The role came with a lot of room. It was fully remote and they trusted
-      me to own my scope from one end to the other, so I decided how to approach the work and
-      kept the team with me as I went. That autonomy is what I got the most out of.
-    technologies:
-      - { name: Ruby on Rails, color: red }
-      - { name: PostgreSQL, color: blue }
-      - { name: MongoDB, color: green }
-      - { name: Sidekiq, color: orange }
-      - { name: Redis, color: red }
-      - { name: Elasticsearch, color: yellow }
-
   - company: NutriFlow
     role: Solo developer
     location: Personal product
@@ -46,6 +26,26 @@ experience:
       - { name: ViewComponent, color: purple }
       - { name: Kamal, color: orange }
       - { name: Docker, color: blue-dark }
+
+  - company: Publidata
+    role: Full-stack developer
+    location: Remote
+    period: April 2026 - August 2026
+    badge: Permanent contract
+    description: >-
+      Publidata makes software for French local authorities. I worked on the dashboard their
+      partner cities use to run waste collection, shipping features and fixing bugs across a
+      Rails monolith. I also contributed to the Rails upgrade and to improving the product,
+      bringing a product and design perspective. The role came with a lot of room. It was fully remote and they trusted
+      me to own my scope from one end to the other, so I decided how to approach the work and
+      kept the team with me as I went. That autonomy is what I got the most out of.
+    technologies:
+      - { name: Ruby on Rails, color: red }
+      - { name: PostgreSQL, color: blue }
+      - { name: MongoDB, color: green }
+      - { name: Sidekiq, color: orange }
+      - { name: Redis, color: red }
+      - { name: Elasticsearch, color: yellow }
 
   - company: Kuartz
     role: Full-stack developer
