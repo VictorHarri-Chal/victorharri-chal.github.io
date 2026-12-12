@@ -14,8 +14,8 @@
 featured:
   - slug: nutri-flow
     name: NutriFlow
-    period: July 2025 - present
-    datetime: "2025-07-01"
+    period: June 2025 - present
+    datetime: "2025-06-01"
     accent: purple
     size: large
     meta_description: >-
@@ -39,7 +39,7 @@ featured:
       scored properly instead of guessed at. Weight, body measurements, hydration and fasting
       are tracked alongside, with the statistics to make sense of them. I designed, built and
       shipped all of it on my own, and the product decisions took as long as the code. It is
-      free and carries no ads, which is not true of much else in this space.
+      free for now and will never carry ads, which is not true of much else in this space.
     link:
       url: https://nutriflow.in/
       label: Visit the site
@@ -149,8 +149,8 @@ featured:
 
   - slug: scandela
     name: Scandela
-    period: Sept 2023 - June 2025
-    datetime: "2025-06-01"
+    period: Sept 2022 - Feb 2025
+    datetime: "2025-02-01"
     accent: emerald
     size: small
     meta_description: >-

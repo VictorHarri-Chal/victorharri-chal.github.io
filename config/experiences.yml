@@ -9,15 +9,15 @@ experience:
   - company: Publidata
     role: Full-stack developer
     location: Remote
-    period: January 2026 - August 2026
+    period: April 2026 - August 2026
     badge: Permanent contract
     description: >-
       Publidata makes software for French local authorities. I worked on the dashboard their
       partner cities use to run waste collection, shipping features and fixing bugs across a
-      Rails monolith. The role came with a lot of room. It was fully remote and they trusted
+      Rails monolith. I also contributed to the Rails upgrade and to improving the product,
+      bringing a product and design perspective. The role came with a lot of room. It was fully remote and they trusted
       me to own my scope from one end to the other, so I decided how to approach the work and
-      kept the team with me as I went. That autonomy is what I got the most out of, and it is
-      where I built AI properly into the way I work rather than using it on the side.
+      kept the team with me as I went. That autonomy is what I got the most out of.
     technologies:
       - { name: Ruby on Rails, color: red }
       - { name: PostgreSQL, color: blue }
@@ -29,14 +29,16 @@ experience:
   - company: NutriFlow
     role: Solo developer
     location: Personal product
-    period: July 2025 - present
+    period: June 2025 - present
     badge: Side project
     description: >-
       A product I own from end to end. I built NutriFlow after four years of lifting and a
-      dozen apps that each solved part of the problem, and it now runs in production with
-      real users on it. The schema, the features, the deploys and every product call are
-      mine, which is a different kind of work from picking up a ticket and a useful
-      counterweight to it.
+      dozen apps that each solved part of the problem, and it is now deployed and opening
+      gradually through a waitlist. The schema, the features, the deploys and every product
+      call are mine, which is a different kind of work from picking up a ticket and a useful
+      counterweight to it. I build it with an agentic Claude Code workflow: a project memory
+      the agent reads before writing anything, automated guardrails, around 5,300 tests and a
+      multi-agent review before every merge.
     technologies:
       - { name: Ruby on Rails 8, color: red }
       - { name: PostgreSQL, color: blue }
@@ -55,8 +57,12 @@ experience:
       clients from a single codebase with modules enabled per customer. Much of the interface
       was data tables, and the team kept the app close to the current Rails release. I spent
       the year on real tickets: features, bug fixes and improvements across the platform.
-      This is where I learned Rails, alongside mentors trained at Le Wagon who took the time
-      to bring me up properly. I also brought in a friend as product owner, which gave me my
+      My last two months were the biggest piece of work: I was the sole developer on a
+      dashboard replacing Monday.com for Oklima, an EDF-backed renewable energy company of
+      around thirty people. I ran discovery on site at La Défense, migrated their Monday data,
+      built the app and trained the team on it, and Kuartz extended my contract to push it
+      forward. This is where I learned Rails, alongside mentors trained at Le Wagon who took the
+      time to bring me up properly. I also brought in a friend as product owner, which gave me my
       first experience of shipping next to someone on the product side. Doing all of it in
       parallel with my degree taught me as much about working inside a company as about Ruby.
     technologies:
@@ -113,7 +119,7 @@ experience:
 
 education:
   - company: Epitech
-    role: Master's in computer science
+    role: Expert in Information Technology, RNCP level 7 (Master's level)
     location: Nantes
     period: October 2021 - August 2025
     description: >-
