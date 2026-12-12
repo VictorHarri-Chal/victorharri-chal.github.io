@@ -39,7 +39,7 @@ featured:
       scored properly instead of guessed at. Weight, body measurements, hydration and fasting
       are tracked alongside, with the statistics to make sense of them. I designed, built and
       shipped all of it on my own, and the product decisions took as long as the code. It is
-      free and carries no ads, which is not true of much else in this space.
+      free for now and will never carry ads, which is not true of much else in this space.
     link:
       url: https://nutriflow.in/
       label: Visit the site
